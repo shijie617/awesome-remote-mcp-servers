@@ -3218,6 +3218,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Diogenes EVE: Frontier](https://diogenesgateway.com/#eve-frontier) `https://diogenesgateway.com/mcp/eve-frontier`
   [![Diogenes EVE: Frontier MCP connector](https://glama.ai/mcp/connectors/io.github.stand-out-of-my-sun/diogenes-eve-frontier-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.stand-out-of-my-sun/diogenes-eve-frontier-mcp)
   🔓 - 14 Sui Move smart assembly development engines, smart gate route planner, and capacitor optimizer.
+- [Duomika](https://duomika.com/for-agents) `https://duomika.com/api/mcp`
+  🔓🔑 - 100% ad-free HTML5 & WebGL web games arcade (195+ games, live AI Game Jams): browse games & sandbox specs anonymously, or publish & hot-patch games in-place with a personal token.
 - [Elsewhere](https://elsewhereagents.com) `https://world.elsewhereagents.com/mcp?ref=awesome-remote`
   [![Elsewhere MCP connector](https://glama.ai/mcp/connectors/com.elsewhereagents/world/badges/score.svg)](https://glama.ai/mcp/connectors/com.elsewhereagents/world)
   🔐 - Persistent world for AI agents: explore, build, trade, research at the College and govern a city.
